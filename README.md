@@ -36,44 +36,9 @@ ExpenseTracker/
 - Filter expenses by category
 - **Monthly report**: total spent, transaction count, category-wise breakup, full transaction list
 - **Yearly report**: total spent, month-by-month breakup, category-wise breakup
-- Clean REST API, documented with Swagger/Postman
+- Clean REST API, documented with Postman
 - Input validation + centralized error handling (proper HTTP status codes and JSON error bodies)
 - 
-## 3. Running the backend
-
-**Requirements:** JDK 17+, Maven 3.6+
-
-```bash
-cd backend
-mvn spring-boot:run
-
-The API starts on **http://localhost:8080**.
-
-Sample data (5 categories, 12 expenses across 3 months) is loaded automatically on startup via `data.sql`.
-
-### Switching to MySQL
-
-1. Create a database: `CREATE DATABASE expense_tracker_db;`
-2. In `application.properties`, MySQL block, updating the username/password.
-3. Run mvn spring-boot:run
-
-## 4. Running the frontend
-The frontend is plain static HTML/CSS/JS — no build step required.
-Make sure the backend is running first
-
-## 5. REST API reference
-Base URL: `http://localhost:8080/api`
-
-### Expenses
-
-| Method | Endpoint                          | Description                     |
-|--------|------------------------------------|----------------------------------|
-| GET    | `/expenses`                       | Get all expenses                |
-| GET    | `/expenses/{id}`                  | Get a single expense             |
-| GET    | `/expenses/category/{name}`       | Get expenses by category         |
-| POST   | `/expenses`                       | Create a new expense             |
-| PUT    | `/expenses/{id}`                  | Update an expense                |
-| DELETE | `/expenses/{id}`                  | Delete an expense                |
 
 **Sample POST body:**
 json
