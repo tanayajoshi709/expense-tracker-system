@@ -1,10 +1,10 @@
 # ExpenseTracker System
 
 A full-stack expense tracking application that lets a user log daily expenses and automatically
-generates **monthly** and **yearly** expense reports (totals, category-wise breakup, transaction lists).
+generates monthly and yearly expense reports (totals, category-wise breakup, transaction lists).
 Built as a REST API backend with a lightweight web dashboard on top.
 
-**Tech stack:** Java 17 · Spring Boot 3 · Spring Data JPA · MySQL · REST API · Swagger/Postman · HTML · CSS · JavaScript · Chart.js
+Tech stack: Java 17 · Spring Boot 3 · Spring Data JPA · MySQL · REST API · Swagger/Postman · HTML · CSS · JavaScript · Chart.js
 
 ## 1. Project structure
 
@@ -28,19 +28,19 @@ ExpenseTracker/
     ├── index.html
     ├── css/style.css
     └── js/app.js
-```
+
 
 ## 2. Features
 
 - Add / view / update / delete daily expenses, each tagged with a category
 - Filter expenses by category
-- **Monthly report**: total spent, transaction count, category-wise breakup, full transaction list
-- **Yearly report**: total spent, month-by-month breakup, category-wise breakup
+- Monthly report: total spent, transaction count, category-wise breakup, full transaction list
+- Yearly report: total spent, month-by-month breakup, category-wise breakup
 - Clean REST API, documented with Postman
 - Input validation + centralized error handling (proper HTTP status codes and JSON error bodies)
 - 
 
-**Sample POST body:**
+Sample POST body:
 json
 {
   "title": "Grocery shopping",
@@ -64,7 +64,7 @@ json
 | GET    | `/reports/monthly?year=2026&month=1`        | Monthly report: total, category breakup, entries |
 | GET    | `/reports/yearly?year=2026`                 | Yearly report: total, month & category breakup   |
 
-**Sample monthly report response:**
+Sample monthly report response:
 json
 {
   "year": 2026,
